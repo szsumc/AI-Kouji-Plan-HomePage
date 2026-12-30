@@ -36,10 +36,13 @@
         <div>
           <h1 id="home-title">工期と協力会社の<br>調整を、<br><span>ひとつの流れで。</span></h1>
           <p class="hero-copy">工程の組み直しから、協力会社への日程確認まで。<span class="nowrap">AI KOUJI PLAN</span>は、工事の段取りをひとつの工程計画で管理できる<span class="nowrap">ソフトウェア</span>です。</p>
-          <button class="button button-primary" id="play-video" type="button" aria-controls="product-video" hidden>
-            <span class="play-icon" aria-hidden="true"></span>
-            <span class="play-label">紹介動画を再生</span>
-          </button>
+          <div class="hero-actions">
+            <button class="button button-primary" id="play-video" type="button" aria-controls="product-video" hidden>
+              <span class="play-icon" aria-hidden="true"></span>
+              <span class="play-label">紹介動画を再生</span>
+            </button>
+            <a class="hero-demo" href="demo-guide.html">操作デモ<span aria-hidden="true">→</span></a>
+          </div>
         </div>
         <figure class="film">
           <video id="product-video" width="1920" height="1080" controls playsinline preload="metadata" poster="assets/promo-poster.jpg" aria-labelledby="film-label">
@@ -50,7 +53,7 @@
         </figure>
       </div>
     </section>
-    <section class="section section-white" aria-labelledby="home-value">
+    <section class="section section-white home-value-section" aria-labelledby="home-value">
       <div class="container">
         <div class="section-intro">
           <div>
@@ -175,10 +178,13 @@
         </figure>
       </div>
     </section>
-    <section class="strip" id="contact" aria-label="お問い合わせ・ご相談">
+    <section class="strip home-contact" id="contact" aria-label="お問い合わせ・ご相談">
       <div class="container">
         <div class="next-panel blueprint">
-          <div><h2>貴社の工程管理についてご相談ください</h2><p>導入・料金・お見積り、個別デモやトライアルについて承ります。</p></div>
+          <div>
+            <h2>貴社の工程管理について<br class="home-contact-break">ご相談ください</h2>
+            <p>導入・料金・お見積り、<br class="home-contact-break">個別デモやトライアルについて承ります。</p>
+          </div>
           <a class="button button-primary" href="contact.html">お問い合わせ・ご相談</a>
         </div>
       </div>
@@ -219,13 +225,13 @@
       <img src="assets/home-data-security.png" alt="ファイアウォールで区切った社内ネットワーク内で、ローカルLLMが業務データを処理する構成例" width="1440" height="810" loading="lazy">
     </dialog>
   </main>
-  <footer class="site-footer">
+  <footer class="site-footer home-footer">
     <div class="container footer-layout">
       <a class="wordmark" href="index.html"><img src="assets/wordmark-small-white.svg" width="1328" height="158" alt="AI KOUJI PLAN"></a>
       <nav aria-label="フッター">
         <a href="demo-guide.html">操作デモ</a>
         <a href="onboarding.html">導入の流れ</a>
-        <a href="contact.html">お問い合わせ・ご相談</a>
+        <a href="contact.html" class="home-footer-contact">お問い合わせ・ご相談</a>
       </nav>
     </div>
   </footer>

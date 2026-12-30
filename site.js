@@ -1,26 +1,76 @@
 const menu = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#site-navigation');
 
-if (menu && navigation) {
-  menu.hidden = false;
-  menu.closest('.site-header').setAttribute('data-menu-ready', '');
+if (menu && navigation && typeof HTMLDialogElement !== 'undefined' && typeof HTMLDialogElement.prototype.showModal === 'function') {
+  const header = menu.closest('.site-header');
+  const mobile = window.matchMedia('(max-width: 860px)');
+  const drawer = document.createElement('dialog');
+  drawer.id = 'mobile-menu';
+  drawer.className = 'mobile-menu';
+  drawer.setAttribute('aria-label', navigation.getAttribute('aria-label'));
 
-  function setMenuOpen(open) {
-    menu.setAttribute('aria-expanded', String(open));
-    menu.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
-    navigation.toggleAttribute('data-open', open);
-  }
+  const drawerHeader = document.createElement('div');
+  drawerHeader.className = 'mobile-menu-header';
+  const wordmark = header.querySelector('.wordmark');
+  const menuLogo = wordmark.querySelector('img').cloneNode(true);
+  const closeButton = document.createElement('button');
+  closeButton.className = 'menu-close';
+  closeButton.type = 'button';
+  closeButton.setAttribute('aria-label', 'メニューを閉じる');
+  closeButton.autofocus = true;
+  closeButton.append(menu.querySelector('.menu-icon').cloneNode(true));
+  drawerHeader.append(menuLogo, closeButton);
+
+  const drawerNav = navigation.cloneNode(true);
+  drawerNav.removeAttribute('id');
+  drawerNav.className = 'mobile-menu-nav';
+  const home = document.createElement('a');
+  home.href = wordmark.getAttribute('href');
+  home.textContent = 'ホーム';
+  if (wordmark.hasAttribute('aria-current')) home.setAttribute('aria-current', 'page');
+  drawerNav.prepend(home);
+  drawerNav.insertBefore(drawerNav.querySelector('[href="onboarding.html"]'), drawerNav.querySelector('[href="demo-guide.html"]'));
+  const contactIcon = document.createElement('span');
+  contactIcon.className = 'floating-contact-icon';
+  contactIcon.setAttribute('aria-hidden', 'true');
+  drawerNav.querySelector('.nav-contact').prepend(contactIcon);
+  drawer.append(drawerHeader, drawerNav);
+  document.body.append(drawer);
+
+  menu.setAttribute('aria-controls', drawer.id);
+  menu.setAttribute('aria-haspopup', 'dialog');
+  menu.hidden = false;
+  header.setAttribute('data-menu-ready', '');
 
   menu.addEventListener('click', () => {
-    setMenuOpen(menu.getAttribute('aria-expanded') !== 'true');
+    if (!mobile.matches || drawer.open) return;
+    drawer.showModal();
+    menu.setAttribute('aria-expanded', 'true');
   });
+  closeButton.addEventListener('click', () => drawer.close());
+  drawerNav.addEventListener('click', event => {
+    if (event.target.closest('a')) drawer.close();
+  });
+  drawer.addEventListener('click', event => {
+    if (event.target === drawer && event.clientX < drawer.getBoundingClientRect().left) drawer.close();
+  });
+  drawer.addEventListener('close', () => {
+    if (!drawer.open) menu.setAttribute('aria-expanded', 'false');
+  });
+  mobile.addEventListener('change', event => {
+    if (!event.matches && drawer.open) drawer.close();
+  });
+}
 
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && !document.querySelector('dialog[open]') && navigation.hasAttribute('data-open')) {
-      setMenuOpen(false);
-      if (menu.getClientRects().length) menu.focus();
-    }
-  });
+const floatingContact = document.querySelector('.floating-contact');
+const homeContactButton = document.querySelector('.home-contact .button');
+
+if (floatingContact && homeContactButton && typeof IntersectionObserver === 'function') {
+  const visibleThreshold = .75;
+  const observer = new IntersectionObserver(([entry]) => {
+    floatingContact.toggleAttribute('data-contact-visible', entry.intersectionRatio >= visibleThreshold);
+  }, {threshold: visibleThreshold});
+  observer.observe(homeContactButton);
 }
 
 const video = document.querySelector('#product-video');
