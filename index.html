@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17232f">
+  <meta name="description" content="AI KOUJI PLANは、工事の工程計画、協力会社の割当、日程確認をひとつの流れで支援するソフトウェアです。">
+  <title>AI KOUJI PLAN｜工事工程と協力会社の日程調整</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="container header-layout">
+      <a class="wordmark" href="index.html" aria-current="page"><img src="assets/wordmark-small-white.svg" width="1328" height="158" alt="AI KOUJI PLAN"></a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-controls="site-navigation" aria-expanded="false" hidden>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="main-nav" id="site-navigation" aria-label="サイトメニュー">
+        <a href="product.html">製品紹介</a>
+        <a href="use-cases.html">活用事例</a>
+        <a href="demo-guide.html">操作デモ</a>
+        <a href="onboarding.html">導入の流れ</a>
+        <a href="contact.html" class="nav-contact">お問い合わせ・ご相談</a>
+      </nav>
+    </div>
+  </header>
+  <a class="floating-contact" href="contact.html">
+    <span class="floating-contact-icon" aria-hidden="true"></span>
+    <span class="floating-contact-label">無料相談・デモ</span>
+  </a>
+  <main id="main" tabindex="-1">
+    <section class="hero blueprint" id="video" aria-labelledby="home-title">
+      <div class="container hero-layout">
+        <div>
+          <h1 id="home-title">工期と協力会社の<br>調整を、<br><span>ひとつの流れで。</span></h1>
+          <p class="hero-copy">工程の組み直しから、協力会社への日程確認まで。<span class="nowrap">AI KOUJI PLAN</span>は、工事の段取りをひとつの工程計画で管理できる<span class="nowrap">ソフトウェア</span>です。</p>
+          <button class="button button-primary" id="play-video" type="button" aria-controls="product-video" hidden>
+            <span class="play-icon" aria-hidden="true"></span>
+            <span class="play-label">紹介動画を再生</span>
+          </button>
+        </div>
+        <figure class="film">
+          <video id="product-video" width="1920" height="1080" controls playsinline preload="metadata" poster="assets/promo-poster.jpg" aria-labelledby="film-label">
+            <source src="assets/ai-kouji-plan-promo.mp4" type="video/mp4">
+            <a href="assets/ai-kouji-plan-promo.mp4">紹介動画を開く</a>
+          </video>
+          <figcaption id="film-label"><strong>AI KOUJI PLAN 紹介動画</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section section-white" aria-labelledby="home-value">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <p class="section-label">工程管理の効率化</p>
+            <h2 id="home-value">計画作成と日程変更の<br>工数を減らす</h2>
+          </div>
+          <p>工程の条件を登録しておけば、毎回の日付入力や照合にかかる手間を減らし、変更案の確認に時間を使えます。</p>
+        </div>
+        <div class="metrics home-metrics">
+          <article class="home-metric">
+            <h3><span class="home-metric-value"><span class="home-metric-qualifier">約</span>80%<span class="home-metric-qualifier">短縮</span></span>工程変更にかかる作業時間</h3>
+            <dl class="home-metric-bars">
+              <div>
+                <dt>従来（Excelでの手作業）</dt>
+                <dd><span class="home-metric-bar" aria-hidden="true"></span><strong>約40分</strong></dd>
+              </div>
+              <div>
+                <dt>AI KOUJI PLAN 導入後</dt>
+                <dd><span class="home-metric-bar home-metric-bar-ai" aria-hidden="true"></span><strong>10分以内</strong></dd>
+              </div>
+            </dl>
+            <p class="home-metric-note">約30工程の内装工事を想定した試算。再計画案の確認まで含めて10分以内と想定。</p>
+          </article>
+          <article class="home-metric">
+            <h3><span class="home-metric-value">2時間<span class="home-metric-qualifier">から</span>最短1分<span class="home-metric-qualifier">へ</span></span>初回の工程案・協力会社案のAI生成</h3>
+            <div class="home-metric-comparison">
+              <div class="home-metric-step">
+                <span>手作業</span>
+                <strong>約2時間</strong>
+                <p>工程表の作成と協力会社の日程照合</p>
+              </div>
+              <span class="home-metric-arrow" aria-hidden="true">→</span>
+              <div class="home-metric-step home-metric-step-ai">
+                <span>AI導入後</span>
+                <strong>最短1分</strong>
+                <p>工程案と協力会社の割当案を同時に生成</p>
+              </div>
+            </div>
+            <p class="home-metric-note">既存テンプレートとデータを使用</p>
+          </article>
+        </div>
+        <p class="model-note">作業時間と人件費の試算例は<a href="product.html#cost-model">製品紹介</a>で確認できます。</p>
+      </div>
+    </section>
+    <section class="section" id="product" aria-labelledby="home-product">
+      <div class="container split">
+        <div class="split-copy">
+          <p class="section-label">工程計画の可視化</p>
+          <h2 id="home-product">工程の全体像をつかみ、変更の影響を確認できる</h2>
+          <p>工程表で当初計画・現在計画・実績を見比べ、遅れの影響を受ける作業を確認できます。協力会社の割当から日程確認まで、同じ案件の情報を使って進められます。</p>
+          <div class="actions" id="demo">
+            <a class="button button-primary" href="use-cases.html">活用事例を見る</a>
+            <a class="button button-light" href="demo-guide.html">サンプル案件を試す</a>
+          </div>
+        </div>
+        <figure class="planned-visual" style="--visual-max: 32.5rem">
+          <a id="schedule-preview-link" href="assets/schedule.jpg" data-image-preview="schedule-preview" aria-label="東京オフィス改装の工程表を拡大表示">
+            <img src="assets/schedule.jpg" alt="東京オフィス改装の当初計画・現在計画・実績を表示したガントチャート" width="1470" height="840" loading="lazy">
+          </a>
+          <figcaption>東京オフィス改装の工程表<span class="nowrap">（クリックで拡大できます）</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section section-white" aria-labelledby="home-checks">
+      <div class="container split home-feature-reversed">
+        <div class="split-copy">
+          <p class="section-label">工程案の整合性チェック</p>
+          <h2 id="home-checks">固定ルールで日程の重複や休業日の作業を採用前に見つける</h2>
+          <p>AIが作成した工程案を、あらかじめ定めたルールでチェックします。工程の重複登録、協力会社の確定済み日程との重なり、休業日に入った作業があれば、該当の工程と日付を表示します。担当者は指摘された箇所を修正し、確認してから工程案を採用できます。</p>
+        </div>
+        <figure class="planned-visual" style="--visual-max: 32.5rem">
+          <a href="assets/home-adoption-check.png" data-image-preview="adoption-preview" aria-label="採用前チェックのサンプル画面を拡大表示">
+            <img src="assets/home-adoption-check.png" alt="採用前チェックで、電気配線を担当する東都電設の日程重複が不適合と表示された画面" width="1800" height="1008" loading="lazy">
+          </a>
+          <figcaption>東都電設の日程重複を検出した例<span class="nowrap">（クリックで拡大できます）</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="home-excel">
+      <div class="container split">
+        <div class="split-copy">
+          <p class="section-label">Excelとの使い分け</p>
+          <h2 id="home-excel">使い慣れたExcelで始め、必要なときに工程表をExcelへ出力できる</h2>
+          <p>既存の工程名・標準工期・前後関係をExcelテンプレートに整理し、内容を確認してから取り込めます。作成した工程表は、当初計画・現在計画・実績を含めてExcelに出力でき、社内共有や保管、オフラインでの確認に使えます。</p>
+        </div>
+        <figure class="planned-visual" style="--visual-max: 32.5rem">
+          <a href="assets/home-excel-workflow.png" data-image-preview="excel-preview" aria-label="Excelとの使い分けの図を拡大表示">
+            <img src="assets/home-excel-workflow.png" alt="東京オフィス改装を例に、Excelテンプレートの準備、取込プレビュー、工程表のExcel出力を示した図" width="1440" height="810" loading="lazy">
+          </a>
+          <figcaption>Excelテンプレートの取込と工程表の出力<span class="nowrap">（クリックで拡大できます）</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section section-white" aria-labelledby="home-data-quality">
+      <div class="container split home-feature-reversed">
+        <div class="split-copy">
+          <p class="section-label">工程データの品質</p>
+          <h2 id="home-data-quality">手入力を減らし、分析前のデータ整備を効率化する</h2>
+          <p>Excelで日付・ステータス・担当者名を手入力すると、無効な日付や表記ゆれが混ざり、集計前の確認や修正に手間がかかることがあります。</p>
+          <p>AI KOUJI PLANでは、有効な日付だけを登録でき、ステータスは定義済みの値で管理します。担当者は登録済みのメンバーから選べます。分析前にデータクレンジングの手間を省けます。</p>
+        </div>
+        <figure class="planned-visual" style="--visual-max: 32.5rem">
+          <a href="assets/home-data-quality.png" data-image-preview="data-quality-preview" aria-label="日付の誤りが工程表と集計に及ぼす影響の図を拡大表示">
+            <img src="assets/home-data-quality.png" alt="日付エラーでガントチャートに空白ができ、100件中45件だけが月別集計に含まれる例" width="1440" height="810" loading="lazy">
+          </a>
+          <figcaption>日付エラーが工程表と集計に与える影響<span class="nowrap">（クリックで拡大できます）</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="home-data-security">
+      <div class="container split">
+        <div class="split-copy">
+          <p class="section-label">データの安全性</p>
+          <h2 id="home-data-security">業務データを守りながら、自社環境でもAIを活用できる</h2>
+          <p>ローカルLLMを貴社の管理環境に配置し、対象のAI処理を社内で完結させる構成をご相談いただけます。工程表や協力会社の情報などの業務データをAIの学習に利用しないことを前提に、導入時に構成ごとの処理範囲とデータの取り扱いを確認します。</p>
+        </div>
+        <figure class="planned-visual" style="--visual-max: 32.5rem">
+          <a href="assets/home-data-security.png" data-image-preview="data-security-preview" aria-label="ローカルLLMの構成図を拡大表示">
+            <img src="assets/home-data-security.png" alt="ファイアウォールで区切った社内ネットワーク内で、ローカルLLMが業務データを処理する構成例" width="1440" height="810" loading="lazy">
+          </a>
+          <figcaption>ローカルLLMの社内ネットワーク構成例<span class="nowrap">（クリックで拡大できます）</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="strip" id="contact" aria-label="お問い合わせ・ご相談">
+      <div class="container">
+        <div class="next-panel blueprint">
+          <div><h2>貴社の工程管理についてご相談ください</h2><p>導入・料金・お見積り、個別デモやトライアルについて承ります。</p></div>
+          <a class="button button-primary" href="contact.html">お問い合わせ・ご相談</a>
+        </div>
+      </div>
+    </section>
+    <dialog class="image-preview" id="schedule-preview" aria-labelledby="schedule-preview-title">
+      <form method="dialog" class="image-preview-header">
+        <strong id="schedule-preview-title">東京オフィス改装の工程表</strong>
+        <button class="button button-light" type="submit" autofocus>閉じる</button>
+      </form>
+      <img src="assets/schedule.jpg" alt="東京オフィス改装の当初計画・現在計画・実績を表示したガントチャート" width="1470" height="840" loading="lazy">
+    </dialog>
+    <dialog class="image-preview" id="adoption-preview" aria-labelledby="adoption-preview-title">
+      <form method="dialog" class="image-preview-header">
+        <strong id="adoption-preview-title">採用前チェック（サンプル）</strong>
+        <button class="button button-light" type="submit" autofocus>閉じる</button>
+      </form>
+      <img src="assets/home-adoption-check.png" alt="採用前チェックで、電気配線を担当する東都電設の日程重複が不適合と表示された画面" width="1800" height="1008" loading="lazy">
+    </dialog>
+    <dialog class="image-preview" id="excel-preview" aria-labelledby="excel-preview-title">
+      <form method="dialog" class="image-preview-header">
+        <strong id="excel-preview-title">Excelとの使い分け</strong>
+        <button class="button button-light" type="submit" autofocus>閉じる</button>
+      </form>
+      <img src="assets/home-excel-workflow.png" alt="東京オフィス改装を例に、Excelテンプレートの準備、取込プレビュー、工程表のExcel出力を示した図" width="1440" height="810" loading="lazy">
+    </dialog>
+    <dialog class="image-preview" id="data-quality-preview" aria-labelledby="data-quality-preview-title">
+      <form method="dialog" class="image-preview-header">
+        <strong id="data-quality-preview-title">工程データの品質</strong>
+        <button class="button button-light" type="submit" autofocus>閉じる</button>
+      </form>
+      <img src="assets/home-data-quality.png" alt="日付エラーでガントチャートに空白ができ、100件中45件だけが月別集計に含まれる例" width="1440" height="810" loading="lazy">
+    </dialog>
+    <dialog class="image-preview" id="data-security-preview" aria-labelledby="data-security-preview-title">
+      <form method="dialog" class="image-preview-header">
+        <strong id="data-security-preview-title">ローカルLLMの構成例</strong>
+        <button class="button button-light" type="submit" autofocus>閉じる</button>
+      </form>
+      <img src="assets/home-data-security.png" alt="ファイアウォールで区切った社内ネットワーク内で、ローカルLLMが業務データを処理する構成例" width="1440" height="810" loading="lazy">
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <a class="wordmark" href="index.html"><img src="assets/wordmark-small-white.svg" width="1328" height="158" alt="AI KOUJI PLAN"></a>
+      <nav aria-label="フッター">
+        <a href="demo-guide.html">操作デモ</a>
+        <a href="onboarding.html">導入の流れ</a>
+        <a href="contact.html">お問い合わせ・ご相談</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

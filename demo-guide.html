@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17232f">
+  <meta name="description" content="東京オフィス改装のサンプルで、工程表、AI工程と協力会社の割当、日程確認を操作できます。">
+  <title>操作デモ｜AI KOUJI PLAN</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="container header-layout">
+      <a class="wordmark" href="index.html"><img src="assets/wordmark-small-white.svg" width="1328" height="158" alt="AI KOUJI PLAN"></a>
+      <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-controls="site-navigation" aria-expanded="false" hidden>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="main-nav" id="site-navigation" aria-label="サイトメニュー">
+        <a href="product.html">製品紹介</a>
+        <a href="use-cases.html">活用事例</a>
+        <a href="demo-guide.html" aria-current="page">操作デモ</a>
+        <a href="onboarding.html">導入の流れ</a>
+        <a href="contact.html" class="nav-contact">お問い合わせ・ご相談</a>
+      </nav>
+    </div>
+  </header>
+  <a class="floating-contact" href="contact.html">
+    <span class="floating-contact-icon" aria-hidden="true"></span>
+    <span class="floating-contact-label">無料相談・デモ</span>
+  </a>
+  <main id="main" tabindex="-1">
+    <section class="page-head blueprint" aria-labelledby="page-title">
+      <div class="container">
+        <p class="section-label">操作デモ</p>
+        <h1 id="page-title">サンプル案件で、実際に操作してみる</h1>
+        <p class="page-lead">東京オフィス改装の工程表、AIによる工程と割当の草案、日程確認を体験できます。確認したい画面から始めてください。</p>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="demo-start">
+      <div class="container">
+        <h2 id="demo-start">試したい操作を選ぶ</h2>
+        <p class="sample-note">各画面はサンプルデータを使用します。メールの送信と回答登録は模擬操作です。</p>
+        <div class="demo-grid">
+          <article class="demo-card">
+            <figure class="planned-visual">
+              <a href="assets/schedule.jpg" data-image-preview="page-image-preview" data-preview-title="東京オフィス改装の工程表" aria-label="東京オフィス改装の工程表を拡大表示">
+                <img src="assets/schedule.jpg" width="1470" height="840" alt="当初計画・現在計画・実績を比較するガントチャート" loading="lazy" decoding="async">
+              </a>
+              <figcaption>工程表の例<span class="nowrap">（クリックで拡大できます）</span></figcaption>
+            </figure>
+            <div class="demo-card-copy">
+              <h3>工程表で進捗を見る</h3>
+              <p>当初計画・現在計画・実績を同じ軸で比較できます。「電気配線」を開き、日程重複の内容を確認してください。</p>
+              <a class="button button-primary" href="demo/index.html#schedule">工程表を開く</a>
+            </div>
+          </article>
+          <article class="demo-card">
+            <figure class="planned-visual">
+              <a href="assets/demo-ai-draft.png" data-image-preview="page-image-preview" data-preview-title="AI工程・割当案" aria-label="AI工程・割当案を拡大表示">
+                <img src="assets/demo-ai-draft.png" width="1376" height="774" alt="電気配線の協力会社案と、対応工種・地域・過去評価などの候補の根拠を示す画面" loading="lazy" decoding="async">
+              </a>
+              <figcaption>AI工程・割当案の例<span class="nowrap">（クリックで拡大できます）</span></figcaption>
+            </figure>
+            <div class="demo-card-copy">
+              <h3>工程案と協力会社案を確認する</h3>
+              <p>「AI案を作成」から計画の条件を選び、生成した工程案と協力会社案を切り替えて確認できます。</p>
+              <a class="button button-primary" href="demo/index.html#draft">AI工程・割当案を開く</a>
+            </div>
+          </article>
+          <article class="demo-card">
+            <figure class="planned-visual">
+              <a href="assets/case-confirmation.jpg" data-image-preview="page-image-preview" data-preview-title="日程確認メールのプレビュー" aria-label="日程確認メールのプレビューを拡大表示">
+                <img src="assets/demo-confirmation.png" width="976" height="549" alt="東都電設宛ての電気配線の日程確認メールのプレビュー" loading="lazy" decoding="async">
+              </a>
+              <figcaption>日程確認メールの例<span class="nowrap">（クリックで拡大できます）</span></figcaption>
+            </figure>
+            <div class="demo-card-copy">
+              <h3>日程確認を進める</h3>
+              <p>作業を選んで宛先と日程、テンプレートから作成したメールを確認します。送信と回答登録の流れも試せます。</p>
+              <a class="button button-primary" href="demo/index.html#confirm">日程確認を開く</a>
+            </div>
+          </article>
+        </div>
+        <section class="operations-links" aria-labelledby="demo-settings">
+          <h3 id="demo-settings">計画の条件を確認する</h3>
+          <ul class="demo-support">
+            <li><a class="text-link" href="demo/index.html#templates">工程テンプレートを開く</a></li>
+            <li><a class="text-link" href="demo/index.html#calendar">稼働日カレンダーを開く</a></li>
+            <li><a class="text-link" href="demo/index.html#suppliers">協力会社を開く</a></li>
+          </ul>
+        </section>
+      </div>
+    </section>
+    <section class="strip" aria-label="導入の流れを見る">
+      <div class="container">
+        <div class="next-panel blueprint">
+          <div><h2>自社で使う場合の流れを確認する</h2><p>初回のご相談や個別デモの進め方、利用開始に向けた準備をご案内します。</p></div>
+          <a class="button button-primary" href="onboarding.html">導入の流れを見る</a>
+        </div>
+      </div>
+    </section>
+    <dialog class="image-preview" id="page-image-preview" aria-labelledby="page-image-preview-title">
+      <form method="dialog" class="image-preview-header">
+        <strong id="page-image-preview-title">画像の拡大表示</strong>
+        <button class="button button-light" type="submit" autofocus>閉じる</button>
+      </form>
+      <div data-preview-image></div>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-layout">
+      <a class="wordmark" href="index.html"><img src="assets/wordmark-small-white.svg" width="1328" height="158" alt="AI KOUJI PLAN"></a>
+      <nav aria-label="フッター">
+        <a href="demo-guide.html">操作デモ</a>
+        <a href="onboarding.html">導入の流れ</a>
+        <a href="contact.html">お問い合わせ・ご相談</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
