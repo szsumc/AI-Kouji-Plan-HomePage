@@ -87,10 +87,6 @@ button { cursor: pointer; }
 .button-light:hover { background: #edf2f6; }
 .text-link { color: var(--action); font-weight: 700; }
 
-body:has(.floating-contact) .container {
-  width: min(calc(100% - 4.75rem - env(safe-area-inset-right)), 72.5rem);
-  margin-inline-end: max(calc(3.25rem + env(safe-area-inset-right)), (100% - 72.5rem) / 2);
-}
 .floating-contact {
   position: fixed;
   z-index: 5;
@@ -470,6 +466,10 @@ body:has(.floating-contact) .container {
 }
 
 @media (width > 790px) {
+  body:has(.floating-contact) .container {
+    width: min(calc(100% - 4.75rem - env(safe-area-inset-right)), 72.5rem);
+    margin-inline-end: max(calc(3.25rem + env(safe-area-inset-right)), (100% - 72.5rem) / 2);
+  }
   .home-feature-reversed { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
   .home-feature-reversed > .planned-visual { order: -1; justify-self: end; }
   @supports (grid-template-rows: subgrid) {
@@ -494,7 +494,6 @@ body:has(.floating-contact) .container {
 
 @media (max-width: 560px) {
   .container { width: calc(100% - 2rem); }
-  body:has(.floating-contact) .container { width: calc(100% - 4.25rem - env(safe-area-inset-right)); }
   .site-header .wordmark img { width: min(48vw, 11rem); }
   .footer-layout { flex-wrap: wrap; padding-block: .85rem; }
   .metrics, .case-nav ul, .form-grid { grid-template-columns: minmax(0, 1fr); }
